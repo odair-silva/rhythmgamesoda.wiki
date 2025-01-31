@@ -10,7 +10,7 @@ Esta wiki foi criada para ajudar entusiastas de jogos de ritmo a encontrar infor
 ## Como navegar na Wiki?
 Acesse os guias disponíveis nos links abaixo:
 
-- [Instalação de Jogos](./Instalação-de-Jogos)
+- [Pump it Up / Dance Dance Revolution](./Pump-it-Up---Dance-Dance-Revolution)
 - [Criação de Controles](./Criação-de-Controles)
 - [Manutenção e Reparos](./Manutenção-e-Reparos)
 
