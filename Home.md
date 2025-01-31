@@ -12,7 +12,6 @@ Acesse os guias disponíveis nos links abaixo:
 
 - [Pump it Up / Dance Dance Revolution](./Pump-it-Up---Dance-Dance-Revolution)
 - [Criação de Controles](./Criação-de-Controles)
-- [Manutenção e Reparos](./Manutenção-e-Reparos)
 
 ## Exemplos Visuais
 Aqui estão algumas imagens e vídeos que ilustram o que você encontrará nesta wiki:
