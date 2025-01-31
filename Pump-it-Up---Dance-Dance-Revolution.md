@@ -1,5 +1,7 @@
 # Pump It Up / Dance Dance Revolution 🎵🕹️  
 
+[Página inicial](./Home)
+
 Nesta seção, você encontrará guias para modificar gabinetes e equipamentos de **Pump It Up** e **Dance Dance Revolution** utilizando microcontroladores como Arduino e Raspberry Pi Pico.  
 
 ## 📌 Tópicos Principais  
